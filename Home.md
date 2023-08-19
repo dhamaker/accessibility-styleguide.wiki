@@ -4,5 +4,5 @@ Welcome to the accessibility-styleguide wiki!
  - [ ] B
  - [ ] C
 
-## TOC
+## Contents
 [Principles](principles.md)
